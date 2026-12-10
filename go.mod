@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/depado/gorich v1.1.5
-	github.com/expr-lang/expr v1.18.1
+	github.com/expr-lang/expr v1.18.2
 	github.com/go-git/go-git/v5 v5.19.4
 	github.com/goccy/go-yaml v1.19.2
 	github.com/google/uuid v1.6.0
